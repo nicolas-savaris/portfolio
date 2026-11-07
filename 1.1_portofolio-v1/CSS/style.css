@@ -212,7 +212,7 @@ background-color: var(--green);
 .project-card:hover{
     transform:translateY(-6px);
 
-background-color: var(--lightest-navy);
+    background-color: var(--lightest-navy);
 
     box-shadow:
         0 15px 35px var(--light-navy)
@@ -231,6 +231,8 @@ background-color: var(--lightest-navy);
     gap: 1.5rem;
 }
 .project-card {
+    display: flex;
+    flex-direction: column;
     background: #0F172A;
     border: 1px solid #334155;
     max-width: 360px;
@@ -242,10 +244,14 @@ background-color: var(--lightest-navy);
         box-shadow .3s ease,
         border-color .3s ease;
 }
+.project-content {
+    flex: 1;
+}
 .project-links {
     display: flex;
     gap: 1rem;
-    margin-top: 2rem;
+    margin-top: auto;
+    padding-top: 2rem;
 }
 
 .project-links .btn {
