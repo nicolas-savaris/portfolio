@@ -245,6 +245,8 @@ background-color: var(--green);
         border-color .3s ease;
 }
 .project-content {
+    display: flex;
+    flex-direction: column;
     flex: 1;
 }
 .project-links {
@@ -275,7 +277,13 @@ background-color: var(--green);
 }
 .project-skills {
     display: flex;
-    flex-wrap: wrap;
-    column-gap: 0.75rem;
-    row-gap: 1rem;
+    margin-top: auto;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 0.75rem;
+    align-items: center;
 }
+
+
+
+
